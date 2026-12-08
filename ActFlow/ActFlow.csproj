@@ -42,6 +42,6 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.0" />
-    <PackageReference Include="ToolsSharp" Version="1.2.16" />
+    <PackageReference Include="ToolsSharp" Version="1.3.4" />
   </ItemGroup>
 </Project>
