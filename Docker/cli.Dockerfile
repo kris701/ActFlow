@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /source
 
 # Copy ActFlow and the CLI
@@ -10,7 +10,7 @@ COPY ./LICENSE.txt ./LICENSE.txt
 RUN dotnet publish ./ActFlow.CLI/ActFlow.CLI.csproj -c release -o /out
 
 # final stage/image
-FROM mcr.microsoft.com/dotnet/sdk:10.0
+FROM mcr.microsoft.com/dotnet/sdk:11.0
 WORKDIR /opt/ActFlow
 COPY --from=build /out ./
 EXPOSE 5523/tcp

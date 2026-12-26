@@ -9,7 +9,7 @@
 ![GitHub commit activity (branch)](https://img.shields.io/github/commit-activity/m/kris701/ActFlow)
 ![Static Badge](https://img.shields.io/badge/Platform-Windows-blue)
 ![Static Badge](https://img.shields.io/badge/Platform-Linux-blue)
-![Static Badge](https://img.shields.io/badge/Framework-dotnet--10.0-green)
+![Static Badge](https://img.shields.io/badge/Framework-dotnet--11.0-green)
 
 # ActFlow
 ActFlow is a simple, no-code, workflow system that takes in a set of activities and strings them together as workflows.
