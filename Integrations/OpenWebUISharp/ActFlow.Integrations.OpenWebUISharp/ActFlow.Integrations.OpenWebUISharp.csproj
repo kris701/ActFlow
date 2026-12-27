@@ -15,7 +15,7 @@
 
 	<PropertyGroup>
 		<PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
-		<Version>1.2.0</Version>
+		<Version>1.2.1</Version>
 	</PropertyGroup>
 
 	<ItemGroup>
@@ -33,7 +33,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="OpenWebUISharp" Version="1.2.8" />
+		<PackageReference Include="OpenWebUISharp" Version="0.14.3" />
 	</ItemGroup>
 
 	<ItemGroup>
